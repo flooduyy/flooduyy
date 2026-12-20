@@ -22,7 +22,7 @@
 
 Python · OpenCV · NumPy · Matplotlib
 
-## Сейчас изучаю
+## Изученные технологии
 
 ![FastAPI, React, TypeScript, Next.js, Docker, scikit-learn](https://skillicons.dev/icons?i=fastapi,react,ts,nextjs,docker,sklearn)
 
@@ -44,15 +44,8 @@ Python · OpenCV · NumPy · Matplotlib
 
 ### [Love Cinema](https://github.com/flooduyy/Love-cinema-recomendations)
 
-*В разработке.*
+*Разработано.*
 
 Персональная киноплатформа: коллекция фильмов, дневник просмотров, оценки, рецензии и рекомендации с учётом вкусов и настроения пользователя.
 
-**Планируемый стек:** Next.js · TypeScript · FastAPI · PostgreSQL · scikit-learn · Docker
-
-## Активность на GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=flooduyy&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;locale=ru" alt="Статистика GitHub" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=flooduyy&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;locale=ru" alt="Языки публичных репозиториев" height="165">
-</p>
+**Стек:** Next.js · TypeScript · FastAPI · PostgreSQL · scikit-learn · Docker
