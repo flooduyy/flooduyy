@@ -34,8 +34,16 @@ Python · OpenCV · NumPy · Matplotlib · scikit-learn
   <img src="https://raw.githubusercontent.com/flooduyy/prosthesis-cable-vision/main/docs/stereo-detection.jpg" alt="Результат выделения тросов на стереопаре" width="600">
 </a>
 
-### [Love Cinema](https://github.com/flooduyy/Love-cinema-recomendations)
+### [Love_cinema](https://github.com/flooduyy/Love-cinema-recomendations)
 
-Персональная киноплатформа: коллекция фильмов, дневник просмотров, оценки, рецензии и рекомендации с учётом вкусов и настроения пользователя.
+Персональная киноплатформа с коллекциями фильмов, дневником просмотров, оценками, рецензиями и аналитикой вкусов. Рекомендательная система использует TF-IDF, косинусную близость и оценки пользователя для персонального подбора фильмов с объяснениями.
 
-**Стек:** Next.js · TypeScript · FastAPI · PostgreSQL · scikit-learn · Docker
+Приложение развёрнуто на VPS Selectel с Docker Compose, PostgreSQL, HTTPS через Caddy и резервным копированием базы данных.
+
+**Стек:** Next.js · TypeScript · FastAPI · PostgreSQL · scikit-learn · Docker · Caddy
+
+[Открыть работающий сайт](https://111-88-118-223.sslip.io/) · [Исходный код](https://github.com/flooduyy/Love-cinema-recomendations)
+
+<a href="https://111-88-118-223.sslip.io/">
+  <img src="assets/love-cinema.png" alt="Главная страница Love_cinema" width="800">
+</a>
