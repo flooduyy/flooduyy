@@ -8,27 +8,19 @@
 
 **Языки программирования**
 
-![Python, C, C++, JavaScript, Swift](https://skillicons.dev/icons?i=python,c,cpp,js,swift)
+![Python, C, C++, JavaScript, TypeScript, Swift](https://skillicons.dev/icons?i=python,c,cpp,js,ts,swift)
 
 **Веб-разработка и базы данных**
 
-![HTML, CSS, PostgreSQL](https://skillicons.dev/icons?i=html,css,postgres)
+![HTML, CSS, React, Next.js, FastAPI, PostgreSQL](https://skillicons.dev/icons?i=html,css,react,nextjs,fastapi,postgres)
 
 **Инструменты разработки**
 
-![Git, GitHub, GitLab, Bash, VS Code](https://skillicons.dev/icons?i=git,github,gitlab,bash,vscode)
+![Git, GitHub, GitLab, Bash, VS Code, Docker](https://skillicons.dev/icons?i=git,github,gitlab,bash,vscode,docker)
 
-**Компьютерное зрение и научные вычисления**
+**Machine Learning, компьютерное зрение и научные вычисления**
 
-Python · OpenCV · NumPy · Matplotlib
-
-## Изученные технологии
-
-![FastAPI, React, TypeScript, Next.js, Docker, scikit-learn](https://skillicons.dev/icons?i=fastapi,react,ts,nextjs,docker,sklearn)
-
-- Fullstack: REST API, архитектура веб-приложений, работа с базами данных.
-- Machine Learning: подготовка данных, рекомендательные алгоритмы и оценка моделей.
-- DevOps: контейнеризация и развёртывание приложений.
+Python · OpenCV · NumPy · Matplotlib · scikit-learn
 
 ## Проекты
 
@@ -43,8 +35,6 @@ Python · OpenCV · NumPy · Matplotlib
 </a>
 
 ### [Love Cinema](https://github.com/flooduyy/Love-cinema-recomendations)
-
-*Разработано.*
 
 Персональная киноплатформа: коллекция фильмов, дневник просмотров, оценки, рецензии и рекомендации с учётом вкусов и настроения пользователя.
 
